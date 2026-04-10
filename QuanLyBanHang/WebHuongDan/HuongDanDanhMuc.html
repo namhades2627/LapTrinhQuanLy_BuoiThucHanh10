@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hướng dẫn Danh mục Hệ thống</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; padding: 25px; color: #333; }
+        .category-box { background: #ffffff; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin-bottom: 30px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        h2 { color: #0078d4; border-bottom: 2px solid #0078d4; padding-bottom: 10px; }
+        h3 { color: #107c10; margin-top: 0; }
+        .controls-list { list-style: none; padding: 0; }
+        .controls-list li { margin-bottom: 12px; padding-left: 30px; position: relative; }
+        .btn-label { font-weight: bold; color: #444; background: #f0f0f0; padding: 2px 8px; border-radius: 4px; border: 1px solid #ccc; font-family: monospace; }
+        .important { color: #d83b01; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h2>Hướng dẫn Quản lý Danh mục</h2>
+    <p>Các Form danh mục giúp bạn thiết lập dữ liệu nền tảng trước khi nhập thông tin sản phẩm và hóa đơn.</p>
+
+    <div class="category-box">
+        <h3>1. Form Loại sản phẩm</h3>
+        <p>Sử dụng để phân loại hàng hóa (ví dụ: Điện thoại, Laptop, Phụ kiện).</p>
+        <ul class="controls-list">
+            <li><span class="btn-label">Tên loại sản phẩm</span>: Nhập tên nhóm hàng mới vào ô này. Lưu ý đây là trường bắt buộc.</li>
+            <li><span class="btn-label">Thêm</span>: Nhấn để kích hoạt chế độ nhập mới.</li>
+            <li><span class="btn-label">Lưu</span>: Xác nhận lưu thông tin vào cơ sở dữ liệu sau khi nhập.</li>
+            <li><span class="btn-label">Hủy bỏ</span>: Thoát khỏi chế độ nhập/sửa mà không lưu thay đổi.</li>
+        </ul>
+    </div>
+
+    <div class="category-box">
+        <h3>2. Form Hãng sản xuất</h3>
+        <p>Quản lý danh sách các thương hiệu hoặc nhà cung cấp (ví dụ: Samsung, Apple, Dell).</p>
+        <ul class="controls-list">
+            <li><span class="btn-label">Tên hãng sản xuất</span>: Nhập tên thương hiệu tương ứng với sản phẩm.</li>
+            <li><span class="btn-label">Sửa</span>: Chọn một dòng trong danh sách bên dưới, sau đó nhấn nút này để thay đổi tên hãng.</li>
+            <li><span class="btn-label">Xóa</span>: Loại bỏ hãng sản xuất khỏi hệ thống. <span class="important">Lưu ý:</span> Không thể xóa các hãng đang có sản phẩm liên kết.</li>
+            <li><span class="btn-label">Thoát</span>: Đóng cửa sổ quản lý hiện tại để quay về màn hình chính.</li>
+        </ul>
+    </div>
+
+    <div style="background: #e1f1ff; padding: 15px; border-radius: 5px;">
+        <strong>Ghi chú kỹ thuật:</strong> Các mã định danh (ID) sẽ được hệ thống tự động sinh ra, bạn chỉ cần tập trung nhập đúng tên danh mục.
+    </div>
+
+    <p><br><a href="index.html" style="text-decoration: none; color: #0078d4; font-weight: bold;">← Quay lại Trang chủ Hướng dẫn</a></p>
+
+</body>
+</html>

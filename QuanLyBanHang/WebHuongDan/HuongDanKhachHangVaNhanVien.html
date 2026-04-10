@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hướng dẫn Khách hàng & Nhân viên</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; color: #333; }
+        .section { margin-bottom: 30px; border-bottom: 1px solid #ddd; padding-bottom: 20px; }
+        h3 { color: #0078d4; }
+        .grid-info { background: #fff8f0; padding: 10px; border-left: 4px solid #ffb900; }
+        kbd { background: #eee; border: 1px solid #ccc; padding: 2px 4px; border-radius: 3px; font-family: monospace; }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <h3>1. Quản lý Khách hàng</h3>
+        <p>Sử dụng Form này để lưu trữ thông tin những người mua hàng tại cửa hàng:</p>
+        <ul>
+            <li><b>Thao tác:</b> Nhập <b>Họ và tên</b>, <b>Điện thoại</b> và <b>Địa chỉ</b>.</li>
+            <li>Nhấn <kbd>Thêm</kbd> để bắt đầu nhập mới và <kbd>Lưu</kbd> để đưa vào cơ sở dữ liệu.</li>
+            <li>Sử dụng ô <kbd>Tìm kiếm</kbd> để tra cứu khách hàng nhanh theo tên hoặc số điện thoại.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h3>2. Quản lý Nhân viên & Phân quyền</h3>
+        <p>Đây là khu vực dành cho quản trị viên để quản lý đội ngũ nhân sự:</p>
+        <ul>
+            <li><b>Thông tin tài khoản:</b> Ngoài họ tên, cần nhập <b>Tên đăng nhập</b> và <b>Mật khẩu</b> để nhân viên truy cập hệ thống.</li>
+            <li><b>Quyền hạn:</b> Chọn mức độ truy cập trong ComboBox <b>Quyền hạn</b> (ví dụ: Admin hoặc Nhân viên).</li>
+            <li><b>Lưu ý:</b> Đảm bảo mỗi nhân viên có một Tên đăng nhập duy nhất để không bị trùng lặp dữ liệu.</li>
+        </ul>
+    </div>
+
+    <div class="grid-info">
+        <strong>Mẹo nhỏ:</strong> Bạn có thể nhấn vào các tiêu đề cột trong bảng danh sách (DataGridView) để sắp xếp thứ tự theo tên hoặc địa chỉ giúp dễ theo dõi hơn.
+    </div>
+
+    <p><br><a href="index.html">Quay lại trang chủ</a></p>
+</body>
+</html>

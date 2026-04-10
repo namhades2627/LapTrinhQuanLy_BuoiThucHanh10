@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hướng dẫn Báo cáo & Thống kê</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; color: #333; }
+        .report-section { background: #f4f4f4; border-radius: 8px; padding: 15px; margin-bottom: 25px; border-left: 5px solid #0078d4; }
+        h2 { color: #0078d4; border-bottom: 2px solid #0078d4; padding-bottom: 5px; }
+        h3 { color: #2b5797; }
+        .note { background: #fff4ce; padding: 10px; border: 1px solid #ffb900; margin-top: 10px; }
+        kbd { background: #eee; border: 1px solid #ccc; padding: 2px 5px; border-radius: 3px; font-family: monospace; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #0078d4; color: white; }
+    </style>
+</head>
+<body>
+    <h2>Hướng dẫn Chức năng Báo cáo - Thống kê</h2>
+
+    <div class="report-section">
+        <h3>1. Thống kê Sản phẩm</h3>
+        <p>Chức năng này giúp bạn theo dõi lượng tồn kho, đơn giá và phân loại hàng hóa trong hệ thống.</p>
+        <ul>
+            <li><strong>Bộ lọc:</strong> Bạn có thể lọc theo <b>Hãng sản xuất</b> hoặc <b>Loại sản phẩm</b> để thu hẹp phạm vi báo cáo.</li>
+            <li><strong>Thực hiện:</strong> Nhấn nút <kbd>Lọc kết quả</kbd> để hiển thị dữ liệu lên bảng báo cáo bên dưới.</li>
+            <li><strong>Thông tin hiển thị:</strong> Báo cáo bao gồm STT, Hãng sản xuất, Loại, Tên sản phẩm, Đơn giá, Số lượng và Thành tiền.</li>
+        </ul>
+    </div>
+
+    <div class="report-section">
+        <h3>2. Thống kê Doanh thu</h3>
+        <p>Chức năng này dùng để tổng hợp số lượng hóa đơn và số tiền bán hàng theo thời gian.</p>
+        <ul>
+            <li><strong>Chọn thời gian:</strong> Nhập ngày bắt đầu tại ô <b>Từ ngày</b> và ngày kết thúc tại ô <b>Đến ngày</b>.</li>
+            <li><strong>Xem báo cáo:</strong>
+                <ul>
+                    <li>Nhấn <kbd>Lọc kết quả</kbd> để xem doanh thu trong khoảng thời gian đã chọn.</li>
+                    <li>Nhấn <kbd>Hiện tất cả</kbd> để xem toàn bộ lịch sử hóa đơn.</li>
+                </ul>
+            </li>
+            <li><strong>Thông tin chi tiết:</strong> Bảng thống kê sẽ liệt kê Mã hóa đơn, Ngày lập, Tên Khách hàng, Nhân viên phụ trách và Tổng tiền của từng đơn hàng.</li>
+        </ul>
+    </div>
+
+    <div class="note">
+        <strong> Mẹo nhỏ:</strong> Tại thanh công cụ của ReportViewer, bạn có thể nhấn nút <b>Print</b> để in trực tiếp báo cáo hoặc nút <b>Export</b> để xuất dữ liệu ra file Excel/PDF nhằm lưu trữ hoặc gửi báo cáo cho quản lý.
+    </div>
+
+    <p><br><a href="index.html" style="text-decoration: none; font-weight: bold; color: #0078d4;">← Quay lại trang chủ hướng dẫn</a></p>
+</body>
+</html>
